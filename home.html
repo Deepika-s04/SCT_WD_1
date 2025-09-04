@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traver - Exquisite Travel Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .parallax {
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .scroll-nav {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+        .card-shadow {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+        .glow-btn {
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
+            transition: all 0.3s ease;
+        }
+        .glow-btn:hover {
+            box-shadow: 0 0 30px rgba(245, 158, 11, 0.9);
+            transform: scale(1.05);
+        }
+        .tour-card:hover {
+            transform: translateY(-10px);
+            background-color: #f0f9ff;
+        }
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            background-color: #fff5f7;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300">
+        <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+            <h1 class="text-2xl md:text-3xl font-bold text-teal-700 flex items-center">
+                <span class="mr-2"></span> Traver
+            </h1>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#home" class="nav-link text-teal-700 hover:text-gold-500 transition">Home</a></li>
+                <li><a href="#about" class="nav-link text-teal-700 hover:text-gold-500 transition">About</a></li>
+                <li><a href="#destinations" class="nav-link text-teal-700 hover:text-gold-500 transition">Destinations</a></li>
+                <li><a href="#tours" class="nav-link text-teal-700 hover:text-gold-500 transition">Tours</a></li>
+                <li><a href="#contact" class="nav-link text-teal-700 hover:text-gold-500 transition">Contact</a></li>
+            </ul>
+            <div class="hidden md:flex space-x-4">
+                <button class="px-4 py-2 border rounded-md  bg-teal-700 text-white ">Sign Up</button>
+                <button class="px-4 py-2 bg-teal-700 text-white rounded-md hover:bg-teal-800 transition">Login</button>
+            </div>
+            <button class="md:hidden text-2xl text-teal-700" id="menu-btn">☰</button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-teal-700 text-white flex-col space-y-4 py-4 px-6">
+            <a href="#home" class="block hover:text-gold-400">Home</a>
+            <a href="#about" class="block hover:text-gold-400">About</a>
+            <a href="#destinations" class="block hover:text-gold-400">Destinations</a>
+            <a href="#tours" class="block hover:text-gold-400">Tours</a>
+            <a href="#contact" class="block hover:text-gold-400">Contact</a>
+        </div>
+    </header>
+
+    
+    <section id="home" class="min-h-screen relative parallax pt-24" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80');">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-center">
+            <div class="px-6 max-w-4xl">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 fade-in delay-200">Discover the World’s Hidden Gems</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 fade-in delay-400">Unveil breathtaking landscapes and cultural wonders with Traver.</p>
+                <a href="#tours" class="px-6 py-3 bg-teal-700 text-white font-semibold rounded-lg hover:bg-teal-800 transition glow-btn">Explore Now</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="py-24 bg-gradient-to-b from-white to-teal-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-gold-500 font-semibold text-xl md:text-2xl mb-2">Our Story</h2>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-teal-700 mb-4">About Traver</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto leading-relaxed">Traver is more than a travel company—it’s a gateway to extraordinary experiences, blending luxury, culture, and adventure with over a decade of expertise.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+               
+                <div class="relative overflow-hidden rounded-2xl card-shadow">
+                    <img src="https://images.unsplash.com/photo-1606944331341-72bf6523ff5e?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Traver Experience" class="w-full h-96 object-cover hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h4 class="text-xl md:text-2xl font-bold">Our Journey Begins</h4>
+                        <p class="text-sm">Celebrating 10+ years of excellence</p>
+                    </div>
+                </div>
+
+                
+                <div class="space-y-6">
+                    <p class="text-gray-700 text-lg leading-relaxed">Founded with a passion for exploration, Traver has been curating bespoke travel experiences for over a decade. Our expert team crafts journeys that unveil the world’s hidden treasures, from pristine beaches to vibrant cultural hubs, ensuring every moment is unforgettable.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="p-6 bg-white rounded-xl card-shadow hover:bg-teal-50 transition duration-300">
+                            <h4 class="text-4xl font-bold text-gold-500 mb-2">10+</h4>
+                            <p class="text-gray-600">Years of Expertise</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-xl card-shadow hover:bg-teal-50 transition duration-300">
+                            <h4 class="text-4xl font-bold text-gold-500 mb-2">50K+</h4>
+                            <p class="text-gray-600">Happy Travelers</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-xl card-shadow hover:bg-teal-50 transition duration-300">
+                            <h4 class="text-4xl font-bold text-gold-500 mb-2">100+</h4>
+                            <p class="text-gray-600">Destinations</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-xl card-shadow hover:bg-teal-50 transition duration-300">
+                            <h4 class="text-4xl font-bold text-gold-500 mb-2">200+</h4>
+                            <p class="text-gray-600">Expert Guides</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="inline-block px-6 py-3 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition duration-200 glow-btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="destinations" class="py-24 bg-teal-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-gold-500 font-semibold text-xl md:text-2xl mb-2">Discover the Finest</h2>
+                <h3 class="text-3xl md:text-5xl font-extrabold text-teal-700 mb-4">Top Destinations</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto leading-relaxed">Embark on a journey to our handpicked destinations, crafted to inspire your next adventure with Traver.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              
+                <div class="bg-white rounded-2xl overflow-hidden card-shadow transition-all duration-300 hover:shadow-2xl hover:-translate-y-3">
+                    <img src="https://images.unsplash.com/photo-1467377791767-c929b5dc9a23?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Maldives Paradise" class="w-full h-72 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-teal-700">Maldives Paradise</h4>
+                            <span class="px-3 py-1 bg-gold-500 text-white text-xs font-semibold rounded-full">Luxury</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-4">South Asia</p>
+                        <div class="flex items-center justify-between">
+                            <p class="text-lg font-semibold text-gold-500">$450</p>
+                            <button class="px-4 py-2 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition-all duration-200">Discover</button>
+                        </div>
+                    </div>
+                </div>
+                
+              
+                <div class="bg-white rounded-2xl overflow-hidden card-shadow transition-all duration-300 hover:shadow-2xl hover:-translate-y-3">
+                    <img src="https://travelbird-images.imgix.net/fc/6b/fc6bb0efc131bc393e48ee9c2541363c?auto=compress%2Cformat&crop=faces%2Cedges%2Ccenter&fit=crop&h=450&w=675" alt="Santorini Escape" class="w-full h-72 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-teal-700">Santorini Escape</h4>
+                            <span class="px-3 py-1 bg-coral-500 text-white text-xs font-semibold rounded-full">Popular</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-4">Greece, Europe</p>
+                        <div class="flex items-center justify-between">
+                            <p class="text-lg font-semibold text-gold-500">$600</p>
+                            <button class="px-4 py-2 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition-all duration-200">Discover</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden card-shadow transition-all duration-300 hover:shadow-2xl hover:-translate-y-3">
+                    <img src="https://s1.it.atcdn.net/wp-content/uploads/2015/11/shutterstock_279572969.jpg" alt="Swiss Alps" class="w-full h-72 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-teal-700">Swiss Alps</h4>
+                            <span class="px-3 py-1 bg-gold-500 text-white text-xs font-semibold rounded-full">Trending</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-4">Switzerland, Europe</p>
+                        <div class="flex items-center justify-between">
+                            <p class="text-lg font-semibold text-gold-500">$700</p>
+                            <button class="px-4 py-2 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition-all duration-200">Discover</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16">
+                <a href="#tours" class="px-6 py-3 bg-teal-800 text-white rounded-lg font-semibold hover:bg-gold-600 transition-all duration-200 glow-btn">Explore All Destinations</a>
+            </div>
+        </div>
+    </section>
+     
+    <section id="contact" class="py-24 bg-gray-50">
+        <div class="max-w-lg mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-teal-700">Get in Touch</h2>
+            <p class="text-gray-600 mb-6 max-w-xl mx-auto">Let’s plan your dream vacation together. Reach out today!</p>
+            <form class="space-y-4">
+                <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                <textarea placeholder="Your Message" class="w-full p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500" rows="5"></textarea>
+                <button type="submit" class="w-full bg-teal-700 text-white p-3 rounded-lg hover:bg-teal-800 transition glow-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-teal-900 text-white py-10">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 px-6">
+            <div>
+                <h3 class="text-2xl font-bold mb-4 text-gold-500">Traver</h3>
+                <p class="text-gray-400">© 2025 Traver. All rights reserved.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-2 text-gray-300">About</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li>About Us</li>
+                    <li>Features</li>
+                    <li>News</li>
+                    <li>Careers</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-2 text-gray-300">Support</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li>FAQ</li>
+                    <li>Contact Us</li>
+                    <li>Account</li>
+                    <li>Accessibility</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-2 text-gray-300">Connect</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-gold-400">Instagram</a>
+                    <a href="#" class="hover:text-gold-400">Facebook</a>
+                    <a href="#" class="hover:text-gold-400">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById("navbar");
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+    
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add("scroll-nav");
+                document.querySelectorAll('.nav-link').forEach(link => link.classList.add('text-teal-700'));
+            } else {
+                navbar.classList.remove("scroll-nav");
+                document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('text-teal-700'));
+            }
+        });
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        document.querySelector('#contact form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
